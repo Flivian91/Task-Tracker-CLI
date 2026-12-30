@@ -1,0 +1,9 @@
+# Local task data & Python cache
+tasks.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
