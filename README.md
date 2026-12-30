@@ -2,7 +2,7 @@
 
 A clean, modular command-line interface (CLI) application built in Python to track and manage daily tasks. Built using only Python's standard library (`argparse`, `json`, `datetime`, `pathlib`) with a layered OOP architecture and local JSON persistence.
 
-*(Inspired by the [roadmap.sh Task Tracker](https://roadmap.sh) backend project.)*
+*(Inspired by the [roadmap.sh Task Tracker](https://roadmap.sh/projects/task-tracker) backend project.)*
 
 ## Features
 
